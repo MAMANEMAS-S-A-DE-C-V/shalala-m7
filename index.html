@@ -13,8 +13,8 @@ body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;display:flex;flex
    siempre visible (la cintilla no se desplaza: el scroll vive en el visor). */
 .cintilla{background:#17110B;color:#fff;text-align:center;font-size:.8rem;padding:.5rem 1rem .6rem;letter-spacing:.02em;border-bottom:2px solid #DE9A3C}
 .cintilla b{color:#DE9A3C}
-.selector-diseno{display:flex;justify-content:center;gap:.35rem;flex-wrap:wrap;margin-top:.5rem}
-.selector-diseno button{appearance:none;border:1px solid rgba(255,255,255,.38);background:rgba(255,255,255,.10);color:#fff;font:inherit;font-weight:700;font-size:.92rem;line-height:1.2;padding:.5rem 1.05rem;border-radius:999px;cursor:pointer}
+.selector-diseno{display:grid;grid-template-columns:repeat(3,1fr);gap:.35rem;max-width:560px;margin:.5rem auto 0}
+.selector-diseno button{appearance:none;border:1px solid rgba(255,255,255,.38);background:rgba(255,255,255,.10);color:#fff;font:inherit;font-weight:700;font-size:.92rem;line-height:1.2;padding:.5rem .25rem;border-radius:999px;cursor:pointer;min-height:44px}
 .selector-diseno button small{display:block;font-size:.72rem;font-weight:600;opacity:.85;letter-spacing:.03em}
 .selector-diseno button:hover{background:rgba(255,255,255,.22)}
 .selector-diseno button.activo{background:#DE9A3C;color:#241A08;border-color:#DE9A3C}
